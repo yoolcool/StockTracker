@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T21:41:51.726Z",
-  "generatedAtKst": "2026. 12. 4. AM 6:41",
-  "tradingDate": "2026-12-03",
+  "generatedAt": "2026-12-04T11:10:59.482Z",
+  "generatedAtKst": "2026. 12. 4. PM 8:10",
+  "tradingDate": "2026-12-04",
   "watchlistMaxItems": 36,
   "marketProfiles": {
     "us": {
@@ -164,13 +164,13 @@
     "us": {
       "market": "us",
       "label": "중립",
-      "score": 46.7,
+      "score": 46.5,
       "actionBias": "방향성 확인",
       "conclusion": "시장 방향성이 중립이다. 종목별 트리거와 현금 비중을 함께 확인한다.",
       "change": {
         "status": "unchanged",
-        "scoreDelta": 0.7,
-        "summary": "중립 maintained (+0.7 pts)."
+        "scoreDelta": -0.2,
+        "summary": "중립 maintained (-0.2 pts)."
       },
       "technical": {
         "score": 43.9,
@@ -209,7 +209,7 @@
             "dataStatus": "ok",
             "dataFreshness": "LIVE",
             "score": 19.8,
-            "lastClose": 27610.9922,
+            "lastClose": 27610.9902,
             "dataDate": "2026-12-03",
             "dailyChangePct": 0.9,
             "return5dPct": 6,
@@ -225,8 +225,8 @@
         ]
       },
       "macro": {
-        "score": 52.1,
-        "label": "매크로 중립-우호",
+        "score": 51.4,
+        "label": "매크로 중립",
         "signals": [
           {
             "ticker": "^TNX",
@@ -352,11 +352,11 @@
             "riskOnWhen": "down",
             "dataStatus": "ok",
             "dataFreshness": "LIVE",
-            "score": 100,
-            "dataDate": "2026-12-03",
-            "return5dPct": -31.1,
-            "return20dPct": -34.5,
-            "reason": "lower is risk-on; 20d -34.5%, 5d -31.1%, score 100"
+            "score": 93,
+            "dataDate": "2026-12-04",
+            "return5dPct": -13.8,
+            "return20dPct": -20,
+            "reason": "lower is risk-on; 20d -20%, 5d -13.8%, score 93"
           }
         ]
       },
@@ -373,17 +373,17 @@
     },
     "kr": {
       "market": "kr",
-      "label": "약세장",
-      "score": 23.7,
-      "actionBias": "신규 매수 보류",
-      "conclusion": "시장 국면이 약세장이다. 현금 우위와 개별 종목 회복 신호 확인이 우선이다.",
+      "label": "중립-하락",
+      "score": 25.9,
+      "actionBias": "반등 확인 우선",
+      "conclusion": "시장 국면이 방어 쪽으로 기울었다. 반등 확인 전까지 매수 속도를 낮춘다.",
       "change": {
-        "status": "unchanged",
+        "status": "changed",
         "scoreDelta": 2.2,
-        "summary": "약세장 maintained (+2.2 pts)."
+        "summary": "약세장 -> 중립-하락"
       },
       "technical": {
-        "score": 4.9,
+        "score": 8.7,
         "label": "하락 추세",
         "benchmarks": [
           {
@@ -395,19 +395,19 @@
             "weight": 0.55,
             "dataStatus": "ok",
             "dataFreshness": "LIVE",
-            "score": 0,
-            "lastClose": 5348.8599,
-            "dataDate": "2026-12-02",
-            "dailyChangePct": 1.2,
-            "return5dPct": 13.9,
-            "return20dPct": -5.9,
-            "return60dPct": -18.7,
-            "drawdownFrom52wHighPct": -43,
-            "ma50": 5769.3,
-            "ma200": 6517.01,
+            "score": 3,
+            "lastClose": 5241.5498,
+            "dataDate": "2026-12-04",
+            "dailyChangePct": -5,
+            "return5dPct": 6.6,
+            "return20dPct": 3.6,
+            "return60dPct": -25.1,
+            "drawdownFrom52wHighPct": -44.2,
+            "ma50": 5706.46,
+            "ma200": 6518.87,
             "aboveMa50": false,
             "aboveMa200": false,
-            "reason": "below MA50, below MA200, 20d -5.9%, score 0"
+            "reason": "below MA50, below MA200, 20d 3.6%, score 3"
           },
           {
             "ticker": "^KQ11",
@@ -418,24 +418,24 @@
             "weight": 0.45,
             "dataStatus": "ok",
             "dataFreshness": "LIVE",
-            "score": 10.9,
-            "lastClose": 732.2,
-            "dataDate": "2026-12-02",
-            "dailyChangePct": 0.1,
-            "return5dPct": 12.5,
-            "return20dPct": 2.4,
-            "return60dPct": -7.3,
-            "drawdownFrom52wHighPct": -40.4,
-            "ma50": 755.76,
-            "ma200": 933.87,
+            "score": 15.7,
+            "lastClose": 711.39,
+            "dataDate": "2026-12-04",
+            "dailyChangePct": -5.9,
+            "return5dPct": 0.3,
+            "return20dPct": 10.4,
+            "return60dPct": -13.5,
+            "drawdownFrom52wHighPct": -42.1,
+            "ma50": 751.85,
+            "ma200": 930.17,
             "aboveMa50": false,
             "aboveMa200": false,
-            "reason": "below MA50, below MA200, 20d 2.4%, score 10.9"
+            "reason": "below MA50, below MA200, 20d 10.4%, score 15.7"
           }
         ]
       },
       "macro": {
-        "score": 58.7,
+        "score": 57.8,
         "label": "매크로 중립-우호",
         "signals": [
           {
@@ -445,11 +445,11 @@
             "riskOnWhen": "down",
             "dataStatus": "ok",
             "dataFreshness": "LIVE",
-            "score": 54,
-            "dataDate": "2026-12-03",
-            "return5dPct": -1.8,
-            "return20dPct": -1.6,
-            "reason": "lower is risk-on; 20d -1.6%, 5d -1.8%, score 54"
+            "score": 55.3,
+            "dataDate": "2026-12-04",
+            "return5dPct": -1.6,
+            "return20dPct": -2.5,
+            "reason": "lower is risk-on; 20d -2.5%, 5d -1.6%, score 55.3"
           },
           {
             "ticker": "^TNX",
@@ -510,11 +510,11 @@
             "riskOnWhen": "down",
             "dataStatus": "ok",
             "dataFreshness": "LIVE",
-            "score": 100,
-            "dataDate": "2026-12-03",
-            "return5dPct": -31.1,
-            "return20dPct": -34.5,
-            "reason": "lower is risk-on; 20d -34.5%, 5d -31.1%, score 100"
+            "score": 93,
+            "dataDate": "2026-12-04",
+            "return5dPct": -13.8,
+            "return20dPct": -20,
+            "reason": "lower is risk-on; 20d -20%, 5d -13.8%, score 93"
           },
           {
             "ticker": "EWY",
@@ -549,35 +549,35 @@
       "name": "SK hynix",
       "market": "kr",
       "dataStatus": "ok",
-      "dataDate": "2026-12-03",
-      "lastClose": 1337000,
-      "dailyChangePct": 3.6,
-      "return5dPct": 27,
-      "return20dPct": 5.8,
-      "drawdownFrom52wHighPct": -55.2,
-      "drawdownFromTrackingHighPct": -28.4,
+      "dataDate": "2026-12-04",
+      "lastClose": 1253000,
+      "dailyChangePct": -6.3,
+      "return5dPct": 12.9,
+      "return20dPct": 10.7,
+      "drawdownFrom52wHighPct": -58.1,
+      "drawdownFromTrackingHighPct": -32.9,
       "high52w": 2987000,
       "trackingWindow": {
         "weeks": 12,
         "tradingDays": 60,
-        "startDate": "2026-09-07",
-        "endDate": "2026-12-03",
+        "startDate": "2026-09-08",
+        "endDate": "2026-12-04",
         "high": 1868000
       },
       "priorPeak": {
         "type": "high",
-        "index": 10,
+        "index": 9,
         "date": "2026-09-21",
         "price": 1868000,
         "label": "신고가 목표"
       },
-      "stage": "3차 매수",
-      "action": "3차 목표가 돌파: 최대 모멘텀 전 단계",
+      "stage": "2차 매수",
+      "action": "2차 목표가 돌파: 추가 분할 매수 후보",
       "confidence": "HIGH",
       "nextTrigger": {
-        "label": "신고가 목표",
-        "price": 1868000,
-        "date": "2026-09-21"
+        "label": "3차 목표가",
+        "price": 1277000,
+        "date": "2026-11-11"
       },
       "bottom": {
         "date": "2026-11-25",
@@ -621,15 +621,8 @@
         "date": "2026-09-21",
         "price": 1868000
       },
-      "distanceToFirstReclaimPct": 15.5,
+      "distanceToFirstReclaimPct": 8.2,
       "chart": [
-        {
-          "date": "2026-09-07",
-          "open": 1737000,
-          "close": 1783000,
-          "high": 1783000,
-          "low": 1733000
-        },
         {
           "date": "2026-09-08",
           "open": 1799000,
@@ -1042,6 +1035,13 @@
           "close": 1337000,
           "high": 1364000,
           "low": 1279000
+        },
+        {
+          "date": "2026-12-04",
+          "open": 1387000,
+          "close": 1253000,
+          "high": 1431000,
+          "low": 1245000
         }
       ],
       "pivots": {
@@ -1105,10 +1105,6 @@
         ],
         "targetPeaks": [
           {
-            "date": "2026-09-09",
-            "price": 1856000
-          },
-          {
             "date": "2026-09-21",
             "price": 1868000
           },
@@ -1138,42 +1134,42 @@
           }
         ]
       },
-      "reason": "3차 매수: bottom 2026-11-25 @ 1030000; 1차 2026-11-24 @ 1158000; 2차 2026-11-19 @ 1183000; 3차 2026-11-11 @ 1277000; breakout 2026-09-21 @ 1868000"
+      "reason": "2차 매수: bottom 2026-11-25 @ 1030000; 1차 2026-11-24 @ 1158000; 2차 2026-11-19 @ 1183000; 3차 2026-11-11 @ 1277000; breakout 2026-09-21 @ 1868000"
     },
     {
       "ticker": "005930.KS",
       "name": "Samsung Electronics",
       "market": "kr",
       "dataStatus": "ok",
-      "dataDate": "2026-12-03",
-      "lastClose": 201000,
-      "dailyChangePct": 2.8,
-      "return5dPct": 17.3,
-      "return20dPct": -0.2,
-      "drawdownFrom52wHighPct": -46.3,
-      "drawdownFromTrackingHighPct": -29.6,
+      "dataDate": "2026-12-04",
+      "lastClose": 188800,
+      "dailyChangePct": -6.1,
+      "return5dPct": 5.4,
+      "return20dPct": 0.1,
+      "drawdownFrom52wHighPct": -49.6,
+      "drawdownFromTrackingHighPct": -33.9,
       "high52w": 374500,
       "trackingWindow": {
         "weeks": 12,
         "tradingDays": 60,
-        "startDate": "2026-09-07",
-        "endDate": "2026-12-03",
+        "startDate": "2026-09-08",
+        "endDate": "2026-12-04",
         "high": 285500
       },
       "priorPeak": {
         "type": "high",
-        "index": 12,
+        "index": 11,
         "date": "2026-09-23",
         "price": 285500,
         "label": "신고가 목표"
       },
-      "stage": "2차 매수",
-      "action": "2차 목표가 돌파: 추가 분할 매수 후보",
-      "confidence": "HIGH",
+      "stage": "관망",
+      "action": "다음 돌파 가격 대기",
+      "confidence": "MEDIUM",
       "nextTrigger": {
-        "label": "3차 목표가",
-        "price": 208000,
-        "date": "2026-11-12"
+        "label": "1차 목표가",
+        "price": 189400,
+        "date": "2026-11-24"
       },
       "bottom": {
         "date": "2026-11-25",
@@ -1217,15 +1213,8 @@
         "date": "2026-09-23",
         "price": 285500
       },
-      "distanceToFirstReclaimPct": 6.1,
+      "distanceToFirstReclaimPct": -0.3,
       "chart": [
-        {
-          "date": "2026-09-07",
-          "open": 267000,
-          "close": 270000,
-          "high": 270000,
-          "low": 264000
-        },
         {
           "date": "2026-09-08",
           "open": 272000,
@@ -1638,6 +1627,13 @@
           "close": 201000,
           "high": 202000,
           "low": 194500
+        },
+        {
+          "date": "2026-12-04",
+          "open": 207500,
+          "close": 188800,
+          "high": 210500,
+          "low": 188400
         }
       ],
       "pivots": {
@@ -1738,42 +1734,42 @@
           }
         ]
       },
-      "reason": "2차 매수: bottom 2026-11-25 @ 170700; 1차 2026-11-24 @ 189400; 2차 2026-11-19 @ 196900; 3차 2026-11-12 @ 208000; breakout 2026-09-23 @ 285500"
+      "reason": "관망: bottom 2026-11-25 @ 170700; 1차 2026-11-24 @ 189400; 2차 2026-11-19 @ 196900; 3차 2026-11-12 @ 208000; breakout 2026-09-23 @ 285500"
     },
     {
       "ticker": "005380.KS",
       "name": "Hyundai Motor",
       "market": "kr",
       "dataStatus": "ok",
-      "dataDate": "2026-12-03",
-      "lastClose": 280000,
-      "dailyChangePct": 2.4,
-      "return5dPct": 8.1,
-      "return20dPct": -4.6,
-      "drawdownFrom52wHighPct": -64.2,
-      "drawdownFromTrackingHighPct": -28.8,
+      "dataDate": "2026-12-04",
+      "lastClose": 269500,
+      "dailyChangePct": -3.7,
+      "return5dPct": 0.2,
+      "return20dPct": -3.6,
+      "drawdownFrom52wHighPct": -65.6,
+      "drawdownFromTrackingHighPct": -30.7,
       "high52w": 783000,
       "trackingWindow": {
         "weeks": 12,
         "tradingDays": 60,
-        "startDate": "2026-09-07",
-        "endDate": "2026-12-03",
-        "high": 393000
+        "startDate": "2026-09-08",
+        "endDate": "2026-12-04",
+        "high": 389000
       },
       "priorPeak": {
         "type": "high",
-        "index": 0,
-        "date": "2026-09-07",
-        "price": 393000,
+        "index": 2,
+        "date": "2026-09-10",
+        "price": 389000,
         "label": "신고가 목표"
       },
-      "stage": "3차 매수",
-      "action": "3차 목표가 돌파: 최대 모멘텀 전 단계",
+      "stage": "2차 매수",
+      "action": "2차 목표가 돌파: 추가 분할 매수 후보",
       "confidence": "HIGH",
       "nextTrigger": {
-        "label": "신고가 목표",
-        "price": 393000,
-        "date": "2026-09-07"
+        "label": "3차 목표가",
+        "price": 275000,
+        "date": "2026-11-10"
       },
       "bottom": {
         "date": "2026-11-23",
@@ -1814,18 +1810,11 @@
       "breakoutTarget": {
         "label": "신고가 목표",
         "targetNumber": null,
-        "date": "2026-09-07",
-        "price": 393000
+        "date": "2026-09-10",
+        "price": 389000
       },
-      "distanceToFirstReclaimPct": 4.7,
+      "distanceToFirstReclaimPct": 0.7,
       "chart": [
-        {
-          "date": "2026-09-07",
-          "open": 389500,
-          "close": 393000,
-          "high": 395000,
-          "low": 386500
-        },
         {
           "date": "2026-09-08",
           "open": 393500,
@@ -2238,6 +2227,13 @@
           "close": 280000,
           "high": 282500,
           "low": 271500
+        },
+        {
+          "date": "2026-12-04",
+          "open": 292500,
+          "close": 269500,
+          "high": 296000,
+          "low": 267000
         }
       ],
       "pivots": {
@@ -2330,42 +2326,42 @@
           }
         ]
       },
-      "reason": "3차 매수: bottom 2026-11-23 @ 247500; 1차 2026-11-19 @ 267500; 2차 2026-11-13 @ 269500; 3차 2026-11-10 @ 275000; breakout 2026-09-07 @ 393000"
+      "reason": "2차 매수: bottom 2026-11-23 @ 247500; 1차 2026-11-19 @ 267500; 2차 2026-11-13 @ 269500; 3차 2026-11-10 @ 275000; breakout 2026-09-10 @ 389000"
     },
     {
       "ticker": "036010.KQ",
       "name": "Abico Electronics",
       "market": "kr",
       "dataStatus": "ok",
-      "dataDate": "2026-12-03",
-      "lastClose": 6350,
-      "dailyChangePct": 1.1,
-      "return5dPct": 25,
-      "return20dPct": 13,
-      "drawdownFrom52wHighPct": -55.5,
-      "drawdownFromTrackingHighPct": -24.1,
+      "dataDate": "2026-12-04",
+      "lastClose": 5950,
+      "dailyChangePct": -6.3,
+      "return5dPct": 8.2,
+      "return20dPct": 13.1,
+      "drawdownFrom52wHighPct": -58.3,
+      "drawdownFromTrackingHighPct": -28.9,
       "high52w": 14260,
       "trackingWindow": {
         "weeks": 12,
         "tradingDays": 60,
-        "startDate": "2026-09-07",
-        "endDate": "2026-12-03",
+        "startDate": "2026-09-08",
+        "endDate": "2026-12-04",
         "high": 8370
       },
       "priorPeak": {
         "type": "high",
-        "index": 18,
+        "index": 17,
         "date": "2026-10-06",
         "price": 8370,
         "label": "신고가 목표"
       },
-      "stage": "3차 매수",
-      "action": "3차 목표가 돌파: 최대 모멘텀 전 단계",
+      "stage": "2차 매수",
+      "action": "2차 목표가 돌파: 추가 분할 매수 후보",
       "confidence": "HIGH",
       "nextTrigger": {
-        "label": "신고가 목표",
-        "price": 8370,
-        "date": "2026-10-06"
+        "label": "3차 목표가",
+        "price": 6080,
+        "date": "2026-11-13"
       },
       "bottom": {
         "date": "2026-11-26",
@@ -2409,15 +2405,8 @@
         "date": "2026-10-06",
         "price": 8370
       },
-      "distanceToFirstReclaimPct": 15,
+      "distanceToFirstReclaimPct": 7.8,
       "chart": [
-        {
-          "date": "2026-09-07",
-          "open": 7030,
-          "close": 7250,
-          "high": 7270,
-          "low": 7020
-        },
         {
           "date": "2026-09-08",
           "open": 7250,
@@ -2830,6 +2819,13 @@
           "close": 6350,
           "high": 6420,
           "low": 6240
+        },
+        {
+          "date": "2026-12-04",
+          "open": 6360,
+          "close": 5950,
+          "high": 6440,
+          "low": 5850
         }
       ],
       "pivots": {
@@ -2862,10 +2858,6 @@
           }
         ],
         "targetLows": [
-          {
-            "date": "2026-09-09",
-            "price": 6870
-          },
           {
             "date": "2026-09-15",
             "price": 6560
@@ -2922,31 +2914,31 @@
           }
         ]
       },
-      "reason": "3차 매수: bottom 2026-11-26 @ 5080; 1차 2026-11-24 @ 5520; 2차 2026-11-19 @ 5670; 3차 2026-11-13 @ 6080; breakout 2026-10-06 @ 8370"
+      "reason": "2차 매수: bottom 2026-11-26 @ 5080; 1차 2026-11-24 @ 5520; 2차 2026-11-19 @ 5670; 3차 2026-11-13 @ 6080; breakout 2026-10-06 @ 8370"
     },
     {
       "ticker": "042660.KS",
       "name": "Hanwha Ocean",
       "market": "kr",
       "dataStatus": "ok",
-      "dataDate": "2026-12-03",
-      "lastClose": 52200,
-      "dailyChangePct": 6.2,
-      "return5dPct": 26.1,
-      "return20dPct": 6,
-      "drawdownFrom52wHighPct": -66.3,
-      "drawdownFromTrackingHighPct": -40.7,
+      "dataDate": "2026-12-04",
+      "lastClose": 48750,
+      "dailyChangePct": -6.6,
+      "return5dPct": 9.2,
+      "return20dPct": 3,
+      "drawdownFrom52wHighPct": -68.5,
+      "drawdownFromTrackingHighPct": -44.7,
       "high52w": 154800,
       "trackingWindow": {
         "weeks": 12,
         "tradingDays": 60,
-        "startDate": "2026-09-07",
-        "endDate": "2026-12-03",
+        "startDate": "2026-09-08",
+        "endDate": "2026-12-04",
         "high": 88100
       },
       "priorPeak": {
         "type": "high",
-        "index": 2,
+        "index": 1,
         "date": "2026-09-09",
         "price": 88100,
         "label": "신고가 목표"
@@ -3001,15 +2993,8 @@
         "date": "2026-09-09",
         "price": 88100
       },
-      "distanceToFirstReclaimPct": 16,
+      "distanceToFirstReclaimPct": 8.3,
       "chart": [
-        {
-          "date": "2026-09-07",
-          "open": 87100,
-          "close": 87300,
-          "high": 87800,
-          "low": 85900
-        },
         {
           "date": "2026-09-08",
           "open": 88500,
@@ -3422,6 +3407,13 @@
           "close": 52200,
           "high": 52400,
           "low": 48650
+        },
+        {
+          "date": "2026-12-04",
+          "open": 52700,
+          "close": 48750,
+          "high": 53500,
+          "low": 48500
         }
       ],
       "pivots": {
@@ -3517,35 +3509,35 @@
       "name": "Hanmi Semiconductor",
       "market": "kr",
       "dataStatus": "ok",
-      "dataDate": "2026-12-03",
-      "lastClose": 183200,
-      "dailyChangePct": 3.8,
-      "return5dPct": 24,
-      "return20dPct": 8.3,
-      "drawdownFrom52wHighPct": -57,
-      "drawdownFromTrackingHighPct": -34.1,
+      "dataDate": "2026-12-04",
+      "lastClose": 169100,
+      "dailyChangePct": -7.7,
+      "return5dPct": 4.9,
+      "return20dPct": 4.8,
+      "drawdownFrom52wHighPct": -60.3,
+      "drawdownFromTrackingHighPct": -39.2,
       "high52w": 426000,
       "trackingWindow": {
         "weeks": 12,
         "tradingDays": 60,
-        "startDate": "2026-09-07",
-        "endDate": "2026-12-03",
+        "startDate": "2026-09-08",
+        "endDate": "2026-12-04",
         "high": 278000
       },
       "priorPeak": {
         "type": "high",
-        "index": 18,
+        "index": 17,
         "date": "2026-10-06",
         "price": 278000,
         "label": "신고가 목표"
       },
-      "stage": "2차 매수",
-      "action": "2차 목표가 돌파: 추가 분할 매수 후보",
-      "confidence": "HIGH",
+      "stage": "1차 매수",
+      "action": "1차 목표가 돌파: V자 반등 1차 분할 매수 후보",
+      "confidence": "MEDIUM",
       "nextTrigger": {
-        "label": "3차 목표가",
-        "price": 184000,
-        "date": "2026-11-11"
+        "label": "2차 목표가",
+        "price": 172400,
+        "date": "2026-11-19"
       },
       "bottom": {
         "date": "2026-11-25",
@@ -3589,15 +3581,8 @@
         "date": "2026-10-06",
         "price": 278000
       },
-      "distanceToFirstReclaimPct": 12,
+      "distanceToFirstReclaimPct": 3.4,
       "chart": [
-        {
-          "date": "2026-09-07",
-          "open": 241500,
-          "close": 240500,
-          "high": 248500,
-          "low": 237500
-        },
         {
           "date": "2026-09-08",
           "open": 241500,
@@ -4010,6 +3995,13 @@
           "close": 183200,
           "high": 184700,
           "low": 174700
+        },
+        {
+          "date": "2026-12-04",
+          "open": 186600,
+          "close": 169100,
+          "high": 189100,
+          "low": 167600
         }
       ],
       "pivots": {
@@ -4098,31 +4090,31 @@
           }
         ]
       },
-      "reason": "2차 매수: bottom 2026-11-25 @ 147300; 1차 2026-11-24 @ 163600; 2차 2026-11-19 @ 172400; 3차 2026-11-11 @ 184000; breakout 2026-10-06 @ 278000"
+      "reason": "1차 매수: bottom 2026-11-25 @ 147300; 1차 2026-11-24 @ 163600; 2차 2026-11-19 @ 172400; 3차 2026-11-11 @ 184000; breakout 2026-10-06 @ 278000"
     },
     {
       "ticker": "069960.KS",
       "name": "Hyundai Department Store",
       "market": "kr",
       "dataStatus": "ok",
-      "dataDate": "2026-12-03",
-      "lastClose": 84200,
-      "dailyChangePct": 3.2,
-      "return5dPct": -5.8,
-      "return20dPct": -2.1,
-      "drawdownFrom52wHighPct": -62.1,
-      "drawdownFromTrackingHighPct": -16.5,
+      "dataDate": "2026-12-04",
+      "lastClose": 81300,
+      "dailyChangePct": -3.4,
+      "return5dPct": -3.9,
+      "return20dPct": -3.2,
+      "drawdownFrom52wHighPct": -63.4,
+      "drawdownFromTrackingHighPct": -19.3,
       "high52w": 222000,
       "trackingWindow": {
         "weeks": 12,
         "tradingDays": 60,
-        "startDate": "2026-09-07",
-        "endDate": "2026-12-03",
+        "startDate": "2026-09-08",
+        "endDate": "2026-12-04",
         "high": 100800
       },
       "priorPeak": {
         "type": "high",
-        "index": 8,
+        "index": 7,
         "date": "2026-09-17",
         "price": 100800,
         "label": "신고가 목표"
@@ -4177,15 +4169,8 @@
         "date": "2026-09-17",
         "price": 100800
       },
-      "distanceToFirstReclaimPct": 7.4,
+      "distanceToFirstReclaimPct": 3.7,
       "chart": [
-        {
-          "date": "2026-09-07",
-          "open": 97000,
-          "close": 97700,
-          "high": 98400,
-          "low": 95600
-        },
         {
           "date": "2026-09-08",
           "open": 98200,
@@ -4598,6 +4583,13 @@
           "close": 84200,
           "high": 84300,
           "low": 81500
+        },
+        {
+          "date": "2026-12-04",
+          "open": 83800,
+          "close": 81300,
+          "high": 84300,
+          "low": 81200
         }
       ],
       "pivots": {
@@ -4622,10 +4614,6 @@
           }
         ],
         "targetLows": [
-          {
-            "date": "2026-09-09",
-            "price": 97400
-          },
           {
             "date": "2026-09-16",
             "price": 98000
@@ -4681,26 +4669,26 @@
       "name": "HD Hyundai Electric",
       "market": "kr",
       "dataStatus": "ok",
-      "dataDate": "2026-12-03",
-      "lastClose": 592000,
-      "dailyChangePct": 20.1,
-      "return5dPct": 52.8,
-      "return20dPct": 47.4,
-      "drawdownFrom52wHighPct": -58.6,
-      "drawdownFromTrackingHighPct": -22.4,
+      "dataDate": "2026-12-04",
+      "lastClose": 528000,
+      "dailyChangePct": -10.8,
+      "return5dPct": 26.2,
+      "return20dPct": 44.1,
+      "drawdownFrom52wHighPct": -63.1,
+      "drawdownFromTrackingHighPct": -29.7,
       "high52w": 1430000,
       "trackingWindow": {
         "weeks": 12,
         "tradingDays": 60,
-        "startDate": "2026-09-07",
-        "endDate": "2026-12-03",
-        "high": 763000
+        "startDate": "2026-09-08",
+        "endDate": "2026-12-04",
+        "high": 751000
       },
       "priorPeak": {
         "type": "high",
-        "index": 0,
-        "date": "2026-09-07",
-        "price": 763000,
+        "index": 1,
+        "date": "2026-09-09",
+        "price": 751000,
         "label": "신고가 목표"
       },
       "stage": "3차 매수",
@@ -4708,8 +4696,8 @@
       "confidence": "HIGH",
       "nextTrigger": {
         "label": "신고가 목표",
-        "price": 763000,
-        "date": "2026-09-07"
+        "price": 751000,
+        "date": "2026-09-09"
       },
       "bottom": {
         "date": "2026-11-09",
@@ -4750,18 +4738,11 @@
       "breakoutTarget": {
         "label": "신고가 목표",
         "targetNumber": null,
-        "date": "2026-09-07",
-        "price": 763000
+        "date": "2026-09-09",
+        "price": 751000
       },
-      "distanceToFirstReclaimPct": 32.6,
+      "distanceToFirstReclaimPct": 18.3,
       "chart": [
-        {
-          "date": "2026-09-07",
-          "open": 728000,
-          "close": 763000,
-          "high": 767000,
-          "low": 721000
-        },
         {
           "date": "2026-09-08",
           "open": 766000,
@@ -5174,6 +5155,13 @@
           "close": 592000,
           "high": 619000,
           "low": 492000
+        },
+        {
+          "date": "2026-12-04",
+          "open": 614000,
+          "close": 528000,
+          "high": 615000,
+          "low": 526000
         }
       ],
       "pivots": {
@@ -5270,42 +5258,42 @@
           }
         ]
       },
-      "reason": "3차 매수: bottom 2026-11-09 @ 356000; 1차 2026-11-02 @ 446500; 2차 2026-10-28 @ 462500; 3차 2026-10-21 @ 499000; breakout 2026-09-07 @ 763000"
+      "reason": "3차 매수: bottom 2026-11-09 @ 356000; 1차 2026-11-02 @ 446500; 2차 2026-10-28 @ 462500; 3차 2026-10-21 @ 499000; breakout 2026-09-09 @ 751000"
     },
     {
       "ticker": "329180.KS",
       "name": "HD Hyundai Heavy Industries",
       "market": "kr",
       "dataStatus": "ok",
-      "dataDate": "2026-12-03",
-      "lastClose": 272500,
-      "dailyChangePct": 4.2,
-      "return5dPct": 14.3,
-      "return20dPct": 0.6,
-      "drawdownFrom52wHighPct": -64.4,
-      "drawdownFromTrackingHighPct": -43.1,
+      "dataDate": "2026-12-04",
+      "lastClose": 253500,
+      "dailyChangePct": -7,
+      "return5dPct": 1.2,
+      "return20dPct": -3.4,
+      "drawdownFrom52wHighPct": -66.9,
+      "drawdownFromTrackingHighPct": -47.1,
       "high52w": 765000,
       "trackingWindow": {
         "weeks": 12,
         "tradingDays": 60,
-        "startDate": "2026-09-07",
-        "endDate": "2026-12-03",
+        "startDate": "2026-09-08",
+        "endDate": "2026-12-04",
         "high": 479000
       },
       "priorPeak": {
         "type": "high",
-        "index": 4,
+        "index": 3,
         "date": "2026-09-11",
         "price": 479000,
         "label": "신고가 목표"
       },
-      "stage": "3차 매수",
-      "action": "3차 목표가 돌파: 최대 모멘텀 전 단계",
-      "confidence": "HIGH",
+      "stage": "1차 매수",
+      "action": "1차 목표가 돌파: V자 반등 1차 분할 매수 후보",
+      "confidence": "MEDIUM",
       "nextTrigger": {
-        "label": "신고가 목표",
-        "price": 479000,
-        "date": "2026-09-11"
+        "label": "2차 목표가",
+        "price": 261500,
+        "date": "2026-11-19"
       },
       "bottom": {
         "date": "2026-11-26",
@@ -5349,15 +5337,8 @@
         "date": "2026-09-11",
         "price": 479000
       },
-      "distanceToFirstReclaimPct": 8.8,
+      "distanceToFirstReclaimPct": 1.2,
       "chart": [
-        {
-          "date": "2026-09-07",
-          "open": 441500,
-          "close": 449000,
-          "high": 453000,
-          "low": 434500
-        },
         {
           "date": "2026-09-08",
           "open": 454000,
@@ -5770,6 +5751,13 @@
           "close": 272500,
           "high": 274000,
           "low": 259500
+        },
+        {
+          "date": "2026-12-04",
+          "open": 273000,
+          "close": 253500,
+          "high": 274500,
+          "low": 252000
         }
       ],
       "pivots": {
@@ -5788,10 +5776,6 @@
           }
         ],
         "highs": [
-          {
-            "date": "2026-09-14",
-            "price": 479000
-          },
           {
             "date": "2026-11-13",
             "price": 271000
@@ -5858,7 +5842,7 @@
           }
         ]
       },
-      "reason": "3차 매수: bottom 2026-11-26 @ 238500; 1차 2026-11-24 @ 250500; 2차 2026-11-19 @ 261500; 3차 2026-11-13 @ 271000; breakout 2026-09-11 @ 479000"
+      "reason": "1차 매수: bottom 2026-11-26 @ 238500; 1차 2026-11-24 @ 250500; 2차 2026-11-19 @ 261500; 3차 2026-11-13 @ 271000; breakout 2026-09-11 @ 479000"
     },
     {
       "ticker": "AAPL",
@@ -6336,9 +6320,9 @@
         },
         {
           "date": "2026-12-03",
-          "open": 349.4,
+          "open": 349.49,
           "close": 346.85,
-          "high": 349.45,
+          "high": 349.49,
           "low": 343.72
         }
       ],
@@ -6920,10 +6904,10 @@
         },
         {
           "date": "2026-12-03",
-          "open": 60.95,
+          "open": 60.91,
           "close": 63.06,
           "high": 63.92,
-          "low": 60.95
+          "low": 60.86
         }
       ],
       "pivots": {
@@ -7504,9 +7488,9 @@
         },
         {
           "date": "2026-12-03",
-          "open": 469.605,
+          "open": 470.31,
           "close": 467.11,
-          "high": 470.21,
+          "high": 470.31,
           "low": 465.51
         }
       ],
@@ -8088,7 +8072,7 @@
         },
         {
           "date": "2026-12-03",
-          "open": 146.12,
+          "open": 146.17,
           "close": 150.57,
           "high": 152.33,
           "low": 146.1
@@ -8672,10 +8656,10 @@
         },
         {
           "date": "2026-12-03",
-          "open": 1332.03,
+          "open": 1332.51,
           "close": 1368.22,
-          "high": 1379.1689,
-          "low": 1327.795
+          "high": 1379.17,
+          "low": 1327.6801
         }
       ],
       "pivots": {
@@ -9264,9 +9248,9 @@
         },
         {
           "date": "2026-12-03",
-          "open": 342.97,
+          "open": 343.57,
           "close": 344.08,
-          "high": 345.6699,
+          "high": 345.67,
           "low": 337.81
         }
       ],
@@ -9860,9 +9844,9 @@
         },
         {
           "date": "2026-12-03",
-          "open": 97.99,
+          "open": 97.95,
           "close": 97.38,
-          "high": 101.6928,
+          "high": 101.69,
           "low": 95.43
         }
       ],
@@ -10452,10 +10436,10 @@
         },
         {
           "date": "2026-12-03",
-          "open": 73.14,
+          "open": 73.22,
           "close": 70.96,
           "high": 75.4,
-          "low": 69.32
+          "low": 69.31
         }
       ],
       "pivots": {
@@ -11050,8 +11034,8 @@
           "date": "2026-12-03",
           "open": 372.26,
           "close": 376.05,
-          "high": 381.86,
-          "low": 372.1345
+          "high": 381.87,
+          "low": 372.13
         }
       ],
       "pivots": {
@@ -11627,9 +11611,9 @@
         },
         {
           "date": "2026-12-03",
-          "open": 420.0625,
+          "open": 420.07,
           "close": 424.76,
-          "high": 430.495,
+          "high": 430.5,
           "low": 418.08
         }
       ],
@@ -12215,7 +12199,7 @@
         },
         {
           "date": "2026-12-03",
-          "open": 738.29,
+          "open": 738.47,
           "close": 761.1,
           "high": 774.8,
           "low": 736.01
@@ -12811,7 +12795,7 @@
         },
         {
           "date": "2026-12-03",
-          "open": 286.63,
+          "open": 286.81,
           "close": 287.74,
           "high": 288.75,
           "low": 285.41
@@ -13403,9 +13387,9 @@
         },
         {
           "date": "2026-12-03",
-          "open": 183.695,
+          "open": 183.725,
           "close": 181.77,
-          "high": 184.8851,
+          "high": 184.885,
           "low": 180.93
         }
       ],
@@ -14561,7 +14545,7 @@
           "date": "2026-12-03",
           "open": 18,
           "close": 17.42,
-          "high": 18.03,
+          "high": 18.08,
           "low": 17.23
         }
       ],
@@ -15130,7 +15114,7 @@
         },
         {
           "date": "2026-12-03",
-          "open": 58.82,
+          "open": 58.86,
           "close": 60.13,
           "high": 61.44,
           "low": 58.445
@@ -16290,9 +16274,9 @@
         },
         {
           "date": "2026-12-03",
-          "open": 138.46,
+          "open": 138.41,
           "close": 138.74,
-          "high": 140.75,
+          "high": 140.76,
           "low": 137.71
         }
       ],
@@ -16890,7 +16874,7 @@
         },
         {
           "date": "2026-12-03",
-          "open": 135.535,
+          "open": 135.52,
           "close": 140.42,
           "high": 142.18,
           "low": 134.57
@@ -17490,7 +17474,7 @@
         },
         {
           "date": "2026-12-03",
-          "open": 141.94,
+          "open": 141.89,
           "close": 147.3,
           "high": 148.45,
           "low": 141.79
@@ -18090,7 +18074,7 @@
         },
         {
           "date": "2026-12-03",
-          "open": 217.995,
+          "open": 218,
           "close": 219.94,
           "high": 220.05,
           "low": 217.8
@@ -19830,7 +19814,7 @@
           "date": "2026-12-03",
           "open": 56.77,
           "close": 57.14,
-          "high": 57.1661,
+          "high": 57.166,
           "low": 56.72
         }
       ],
@@ -20404,7 +20388,7 @@
         },
         {
           "date": "2026-12-03",
-          "open": 24.21,
+          "open": 24.2,
           "close": 24.38,
           "high": 24.799,
           "low": 24.2
@@ -20989,7 +20973,7 @@
           "date": "2026-12-03",
           "open": 20.61,
           "close": 20.88,
-          "high": 21.1161,
+          "high": 21.12,
           "low": 20.61
         }
       ],
@@ -21569,7 +21553,7 @@
           "date": "2026-12-03",
           "open": 42.97,
           "close": 44.57,
-          "high": 44.895,
+          "high": 44.9,
           "low": 42.91
         }
       ],
